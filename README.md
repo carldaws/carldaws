@@ -1,5 +1,9 @@
 Software Engineer - Isle of Wight, UK
 
+I'm a senior software engineer with 12 years of hands-on experience building web products in Ruby on Rails, React, TypeScript, PostgreSQL and MySQL, and I've spent several years recruiting, managing and mentoring engineers. I'm currently at Dexory, working on its warehouse intelligence platform.
+
+I'm a full-stack developer, equally interested in improving performance and correctness and in making products that are great to use.
+
 ### Working with AI coding agents
 
 - [squiggles](https://github.com/carldaws/squiggles) (TypeScript): an MCP server that gives agents the diagnostics, navigation and refactoring of any LSP server
